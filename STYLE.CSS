@@ -1,0 +1,82 @@
+Style · CSS :root {
+  --ink: #1d2433;
+  --accent: #1f6f6b;
+  --paper: #ffffff;
+  --bg: #e8ecef;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.6;
+  padding: 24px 12px;
+}
+.resume {
+  max-width: 800px;
+  margin: auto;
+  background: var(--paper);
+}
+header {
+  background: var(--accent);
+  color: #fff;
+  padding: 32px;
+}
+h1 {
+  font-size: 2.2rem;
+  line-height: 1.2;
+}
+header a {
+  color: #fff;
+}
+.content {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 32px;
+  padding: 32px;
+}
+h2 {
+  font-size: 1.15rem;
+  color: var(--accent);
+  border-bottom: 2px solid var(--accent);
+  margin-bottom: 10px;
+}
+section {
+  margin-bottom: 22px;
+}
+ul {
+  padding-left: 18px;
+}
+button {
+  display: block;
+  margin: 16px auto;
+  padding: 10px 22px;
+  background: var(--accent);
+  color: #fff;
+  border: 0;
+  border-radius: 4px;
+  cursor: pointer;
+}
+@media (max-width: 600px) {
+  .content {
+    grid-template-columns: 1fr;
+  }
+}
+@media print {
+  body {
+    background: #fff;
+    padding: 0;
+  }
+  button {
+    display: none;
+  }
+  header {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
